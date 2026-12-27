@@ -2,7 +2,7 @@
 
 Who is hiring, what jobs pay and how many are remote, counted every week from more than 300,000 open jobs that employers publish on their own career sites.
 
-**Read the report:** https://arivers81z.github.io/weekly-hiring-report/
+**Read the report:** https://midas-tools.github.io/weekly-hiring-report/
 
 - Employers with the most new jobs this week
 - Published US pay for about 30 roles, by level
