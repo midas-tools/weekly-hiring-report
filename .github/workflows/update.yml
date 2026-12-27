@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  SITE_URL: https://arivers81z.github.io/weekly-hiring-report/
+  SITE_URL: https://midas-tools.github.io/weekly-hiring-report/
 
 jobs:
   update:
