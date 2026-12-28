@@ -502,5 +502,173 @@
     43000
    ]
   }
+ },
+ {
+  "date": "2026-12-28",
+  "open": 385979,
+  "week": 22629,
+  "remote": 34.9,
+  "roles": {
+   "software-engineer": [
+    15861,
+    876,
+    205000
+   ],
+   "machine-learning-engineer": [
+    3847,
+    194,
+    220000
+   ],
+   "data-engineer": [
+    2041,
+    96,
+    175000
+   ],
+   "data-scientist": [
+    1221,
+    43,
+    190000
+   ],
+   "data-analyst": [
+    1624,
+    102,
+    127000
+   ],
+   "devops-engineer": [
+    3753,
+    171,
+    185000
+   ],
+   "security-engineer": [
+    2471,
+    164,
+    195000
+   ],
+   "product-manager": [
+    4672,
+    463,
+    197000
+   ],
+   "product-designer": [
+    1381,
+    113,
+    195000
+   ],
+   "mechanical-engineer": [
+    1417,
+    55,
+    160000
+   ],
+   "electrical-engineer": [
+    1516,
+    56,
+    168000
+   ],
+   "manufacturing-engineer": [
+    1128,
+    40,
+    152000
+   ],
+   "account-executive": [
+    7726,
+    317,
+    169000
+   ],
+   "sales-development-representative": [
+    2659,
+    133,
+    75000
+   ],
+   "customer-success-manager": [
+    1291,
+    93,
+    128000
+   ],
+   "marketing-manager": [
+    2471,
+    184,
+    158000
+   ],
+   "recruiter": [
+    1931,
+    154,
+    141000
+   ],
+   "accountant": [
+    1754,
+    79,
+    104000
+   ],
+   "financial-analyst": [
+    433,
+    27,
+    116000
+   ],
+   "project-manager": [
+    4120,
+    242,
+    130000
+   ],
+   "operations-manager": [
+    1865,
+    122,
+    140000
+   ],
+   "executive-assistant": [
+    1051,
+    72,
+    100000
+   ],
+   "attorney": [
+    2052,
+    138,
+    203000
+   ],
+   "registered-nurse": [
+    2314,
+    299,
+    88000
+   ],
+   "nurse-practitioner": [
+    2275,
+    68,
+    156000
+   ],
+   "physical-therapist": [
+    2308,
+    132,
+    95000
+   ],
+   "medical-assistant": [
+    612,
+    52,
+    50000
+   ],
+   "therapist": [
+    1260,
+    72,
+    90000
+   ],
+   "behavior-technician": [
+    1937,
+    635,
+    49000
+   ],
+   "teacher": [
+    2613,
+    179,
+    70000
+   ],
+   "store-manager": [
+    1049,
+    67,
+    54000
+   ],
+   "warehouse-associate": [
+    458,
+    23,
+    44000
+   ]
+  }
  }
 ]
