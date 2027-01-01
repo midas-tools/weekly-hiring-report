@@ -15,6 +15,6 @@ The numbers are free to reuse with a link to the report (CC BY 4.0). Download th
 
 `build.mjs` reads one file of totals, writes plain HTML pages and needs no packages. A GitHub Action runs it every Monday. How the jobs are counted, and what is left out, is explained on the report's "How we count" page.
 
-The individual job postings are available through the [Career Site Jobs API](https://midas-tools.pages.dev/) by the same makers.
+The individual job postings are available through the [Career Site Jobs API](https://midashire.com/jobs-api/) by the same makers.
 
 Place names: GeoNames, CC BY 4.0.
